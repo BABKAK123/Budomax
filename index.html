@@ -1,221 +1,264 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BUDOMAX — Remonty i wykończenia Łódź</title>
-
+<title>BUDOMAX – Remonty i wykończenia Łódź</title>
+<meta name="claude:search" content="Strona firmy remontowej BUDOMAX z Łodzi: malowanie, gładzie, zabudowy GK, łazienki, podłogi i remonty kompleksowe. Ciemne menu, duże hasło na zdjęciu, pomarańczowe akcenty i zielononiebieskie przyciski, podstrony usług, cennika, realizacji, bloga i kontaktu z formularzem.">
+<meta name="description" content="BUDOMAX – rodzinna ekipa remontowa z Łodzi. Malowanie, gładzie, zabudowy GK, łazienki, podłogi. 30+ lat doświadczenia, OC 200 000 zł, faktury VAT.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
+:root{--or:#d9500a;--tl:#1f8290;--ink:#213a44;--tx:#455a64;--bg:#fdfdfb;--card:#ffffff;--pale:#fbeae2;--tlp:#e3f1f3;--dk:#213a44;--ln:#e6eaec;--sh:0 6px 22px rgba(33,58,68,.10);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#eaf1f2;--tx:#a9bbc0;--bg:#121c20;--card:#1a272c;--pale:#3a2418;--tlp:#17343a;--dk:#0e171a;--ln:#2a3a40;--sh:none;--tl:#3aa6b6;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#eaf1f2;--tx:#a9bbc0;--bg:#121c20;--card:#1a272c;--pale:#3a2418;--tlp:#17343a;--dk:#0e171a;--ln:#2a3a40;--sh:none;--tl:#3aa6b6;color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0b1018;color:#f5f7fa}
-a{text-decoration:none;color:inherit}
-.wrap{max-width:1180px;margin:auto;padding:0 24px}
-
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
-.logo{font-size:25px;font-weight:900;letter-spacing:1px}
-.logo span{color:#208cff}
-.navlinks{display:flex;gap:28px;color:#aeb8c6;font-size:14px}
-.navlinks a:hover{color:#fff}
-
-.btn{display:inline-flex;padding:14px 20px;border-radius:8px;background:#1687ff;color:white;font-weight:800}
-.hero{padding:90px 0 105px;background:radial-gradient(circle at 80% 25%,#12345b 0,transparent 38%),linear-gradient(135deg,#0b1018,#101925)}
-.eyebrow{color:#3da1ff;font-weight:800;letter-spacing:2px;font-size:13px;text-transform:uppercase}
-.hero h1{font-size:clamp(42px,6vw,76px);line-height:.98;margin:18px 0;max-width:800px}
-.hero h1 span{color:#218cff}
-.hero p{font-size:19px;line-height:1.6;color:#b8c2cf;max-width:680px}
-.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
-.outline{border:1px solid #344152;padding:14px 20px;border-radius:8px;font-weight:700}
-
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:65px;background:#263140}
-.stat{background:#101925;padding:24px}
-.stat b{font-size:25px}
-.stat small{display:block;color:#8f9baa;margin-top:7px}
-
-.section{padding:85px 0}
-.light{background:#f4f7fa;color:#111820}
-.section h2{font-size:42px;margin:10px 0 14px}
-.lead{color:#738092;max-width:650px;line-height:1.6}
-
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-.card{padding:28px;background:#fff;border:1px solid #e3e8ee;border-radius:12px}
-.darkcard{background:#121b27;border:1px solid #263444}
-.card h3{margin:18px 0 8px;font-size:20px}
-.card p{color:#7a8796;line-height:1.55}
-.darkcard p{color:#aeb8c6}
-.num{font-size:13px;font-weight:900;color:#208cff}
-
-.about{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
-.checks{list-style:none;padding:0}
-.checks li{margin:16px 0;color:#bbc4cf}
-.checks li:before{content:'✓';color:#208cff;font-weight:bold;margin-right:12px}
-
-.gallery{position:relative;margin-top:35px}
-.gallery-track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:12px}
-.gallery-track img{flex:0 0 auto;width:auto;max-width:90vw;height:420px;object-fit:cover;border-radius:14px;scroll-snap-align:start;border:1px solid #dce3eb;image-rendering:-webkit-optimize-contrast;}
-.gallery-controls{display:flex;justify-content:flex-end;gap:10px;margin-top:12px}
-.gallery-controls button{border:0;border-radius:8px;padding:12px 18px;background:#1687ff;color:#fff;font-size:18px;cursor:pointer}
-
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.contactbox{padding:34px;border:1px solid #293747;border-radius:14px;background:#111a25}
-.contactbox a{display:block;font-size:22px;font-weight:800;margin:12px 0;color:#fff}
-.contactbox .btn{display:inline-flex;font-size:16px}
-
-.footer{padding:30px 0;color:#7e8997;border-top:1px solid #263140;font-size:13px}
-.footer-wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.footer-link{color:#aeb8c6;text-decoration:underline}
-.footer-link:hover{color:#fff}
-
-@media(max-width:760px){
-  .navlinks{display:none}
-  .hero{padding:65px 0}
-  .stats,.cards,.about,.contact{grid-template-columns:1fr}
-  .section{padding:60px 0}
-  .hero h1{font-size:48px}
-  .nav .btn{padding:10px 13px}
-  .gallery-track img{flex-basis:auto;width:auto;height:280px}
-  .footer-wrap{flex-direction:column;align-items:flex-start}
-}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:inherit}h1,h2,h3{color:var(--ink);line-height:1.15;margin:0}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(24,38,44,.96);color:#fff}
+.bar{display:flex;align-items:center;gap:28px;min-height:70px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;letter-spacing:.3px}
+.logo b{width:34px;height:34px;border-radius:9px;background:var(--or);display:grid;place-items:center;font-size:19px}
+nav{display:flex;gap:24px;margin:0 auto 0 12px;overflow-x:auto;white-space:nowrap}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:4px 0}
+nav a.on{color:#ff8a4c}nav a:hover{color:#ff8a4c}
+.tel{display:flex;gap:8px;align-items:center;font-weight:700;text-decoration:none;white-space:nowrap}.tel .i{width:19px;height:19px}
+.btn{display:inline-block;font:700 15px "Segoe UI",Roboto,Arial,sans-serif;text-decoration:none;padding:13px 24px;border-radius:10px;border:2px solid transparent;cursor:pointer;text-align:center}
+.bt{background:var(--tl);color:#fff}.bo{background:var(--or);color:#fff}.bl{background:#fff;color:var(--or)}
+.bg{background:transparent;color:#fff;border-color:#fff}
+.btn:hover{filter:brightness(1.08)}
+header .btn{padding:10px 20px}
+@media(max-width:900px){.bar{gap:6px 18px;padding:8px 0}nav{order:3;width:100%;margin:0}.tel{display:none;}header .btn{margin-left:auto}}
+/* views */
+[data-v]{display:none}
+body[data-p=home] [data-v~=home],body[data-p=uslugi] [data-v~=uslugi],body[data-p=cennik] [data-v~=cennik],body[data-p=realizacje] [data-v~=realizacje],body[data-p=blog] [data-v~=blog],body[data-p=kontakt] [data-v~=kontakt]{display:block}
+/* hero */
+.hero{min-height:84vh;display:grid;place-items:center;text-align:center;color:#fff;padding:90px 0;
+background:linear-gradient(rgba(22,32,37,.74),rgba(22,32,37,.82)),url("korytarz.jpg") center/cover,#2a3d45}
+.hero h1{color:#fff;font-size:clamp(40px,7vw,72px);font-weight:800;margin-bottom:22px}
+.hero .o{color:#ff7a33;font-size:clamp(20px,3vw,30px);font-weight:600;max-width:24em;margin:0 auto 16px}
+.hero p{margin:0 auto 14px;max-width:40em;font-size:18px;color:#e9eff1}
+.row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:26px}
+/* sections */
+section{padding:84px 0}
+.t{text-align:center}.t h2{font-size:clamp(28px,4vw,40px);font-weight:800}.t h2 em{font-style:normal;color:var(--or)}
+.t .s{max-width:36em;margin:12px auto 48px}
+.g{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.f{text-align:center}.f h3{font-size:19px;margin:16px 0 6px}.f p{margin:0;font-size:15px}
+.ci{width:64px;height:64px;border-radius:50%;background:var(--pale);color:var(--or);display:grid;place-items:center;margin:0 auto}
+.alt{background:var(--card)}
+.c{background:var(--card);border-radius:22px;box-shadow:var(--sh);padding:26px;border:1px solid var(--ln)}
+.c.top{border-top:4px solid var(--or)}
+.sq{width:56px;height:56px;border-radius:12px;background:var(--pale);color:var(--or);display:grid;place-items:center;margin-bottom:18px}
+.sq.r{border-radius:50%;background:var(--tlp);color:var(--tl);width:64px;height:64px}
+.c h3{font-size:20px;margin-bottom:8px}.c p{margin:0 0 14px;font-size:15px}
+.c a.m{color:var(--or);font-weight:700;text-decoration:none;font-size:15px}.c.tc a.m{color:var(--tl)}
+.pl{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}.pl li{background:var(--bg);border:1px solid var(--ln);border-radius:8px;padding:3px 11px;font-size:13px}
+.cta{background:var(--or);color:#fff;text-align:center;padding:68px 0}
+.cta h2{color:#fff;font-size:clamp(28px,4vw,38px);margin-bottom:10px}.cta p{margin:0;font-size:19px}
+/* page head */
+.ph{background:#1a2630;text-align:center;padding:60px 0 50px}
+.ph h1{color:#2ba0b2;font-size:clamp(34px,5vw,52px);font-weight:800}.ph p{color:#e9eff1;max-width:40em;margin:14px auto 0;font-size:18px}
+/* cennik */
+.pr{max-width:860px;margin:0 auto}.pr h3{margin:34px 0 10px;font-size:22px;color:var(--ink)}
+.pr .rw{display:flex;justify-content:space-between;gap:16px;padding:13px 4px;border-bottom:1px solid var(--ln)}.pr .rw b{color:var(--ink);white-space:nowrap}
+.info{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:22px 26px;margin-top:34px}.info ul{margin:8px 0 0;padding-left:20px}
+/* gal, blog */
+.gal{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block}
+details{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:18px 24px;margin-bottom:14px;box-shadow:var(--sh)}
+summary{font-weight:700;font-size:18px;color:var(--ink);cursor:pointer}details p{margin:12px 0 0}
+/* kontakt */
+.kg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+@media(max-width:860px){.kg{grid-template-columns:1fr;gap:34px}section{padding:56px 0}}
+.kg h2{font-size:30px;margin-bottom:22px}
+.kc{display:flex;gap:16px;background:var(--card);border:1px solid var(--ln);border-radius:20px;padding:20px 22px;margin-bottom:16px;align-items:flex-start}
+.kc .ci{width:48px;height:48px;background:var(--tl);color:#fff}.kc .ci.d{background:#3a4a56}
+.kc h4{margin:0;color:var(--ink);font-size:17px}.kc a{color:var(--tl);font-weight:600;text-decoration:none}.kc .n{font-size:24px;font-weight:700}.kc small{display:block;color:var(--tx)}
+form{display:grid;gap:16px}.fr{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:560px){.fr{grid-template-columns:1fr}}
+label{display:grid;gap:6px;font-weight:600;font-size:14px;color:var(--ink)}
+input,select,textarea{font:inherit;font-weight:400;padding:13px 15px;border:1px solid var(--ln);border-radius:10px;background:var(--card);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--tl);outline:0}
+.ck{display:flex;gap:10px;font-weight:400;font-size:13px;align-items:flex-start}.ck input{width:auto;margin-top:4px}
+form .btn{width:100%;font-size:17px;padding:16px}
+.nt{text-align:center;font-size:13px;margin:0}
+/* footer */
+footer{background:var(--dk);color:#b8c8cc;padding:56px 0 24px;font-size:15px}
+footer .fg{display:grid;gap:34px;grid-template-columns:1.4fr 1fr 1fr 1.3fr}
+@media(max-width:860px){footer .fg{grid-template-columns:1fr 1fr}}
+footer a{display:block;text-decoration:none;padding:5px 0}footer a:hover{color:#fff}
+footer .logo{color:#2ba0b2;margin-bottom:14px}
+footer .ct{display:flex;gap:12px;align-items:flex-start;padding:6px 0}.ct .i{color:#2ba0b2;width:19px;height:19px;margin-top:3px}.ct a{padding:0}
+.cp{margin-top:34px;padding-top:18px;border-top:1px solid #35505a;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:14px}.cp a{display:inline;padding:0}
 </style>
 </head>
-
 <body>
-<header>
-  <div class="wrap nav">
-    <div class="logo">BUDO<span>MAX</span></div>
-    <nav class="navlinks">
-      <a href="#uslugi">Usługi</a>
-      <a href="#onas">O nas</a>
-      <a href="#realizacje">Realizacje</a>
-      <a href="#obiekty">Obiekty</a>
-    </nav>
-    <a class="btn" href="#kontakt">Kontakt</a>
-  </div>
-</header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></symbol>
+<symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c3 0 5 2 5 5"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+<symbol id="build" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M10 21v-4h4v4"/></symbol>
+<symbol id="brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 13h18"/></symbol>
+<symbol id="lay" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="13" width="8" height="7" rx="1"/><rect x="14" y="13" width="7" height="7" rx="1"/></symbol>
+<symbol id="edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></symbol>
+<symbol id="cols" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 5v14M15 5v14"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4c0 1-1 2-2 2A16 16 0 013 6c0-1 1-2 2-2z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+</defs></svg>
+
+<header><div class="w bar">
+  <a class="logo" href="#home"><b>B</b>BUDOMAX</a>
+  <nav aria-label="Menu główne"><a href="#home">Strona główna</a><a href="#uslugi">Usługi</a><a href="#cennik">Cennik</a><a href="#realizacje">Realizacje</a><a href="#blog">Blog</a><a href="#kontakt">Kontakt</a></nav>
+  <a class="tel" href="tel:+48600340962"><svg class="i"><use href="#phone"/></svg>600 340 962</a>
+  <a class="btn bt" href="#kontakt">Zapytaj o wycenę</a>
+</div></header>
 
 <main>
-<section class="hero">
-  <div class="wrap">
-    <div class="eyebrow">Remonty • Wykończenia • Łódź i okolice</div>
-    <h1>Robimy remonty,<br><span>które mają sens.</span></h1>
-    <p>BUDOMAX to rodzinna ekipa od remontów i wykończeń wnętrz. Malowanie, gładzie, zabudowy GK, łazienki i podłogi — od przygotowania do gotowego pomieszczenia.</p>
+<!-- HOME -->
+<div class="hero" data-v="home"><div class="w">
+  <h1>Twój remont.<br>Zrobiony porządnie.</h1>
+  <div class="o">Rodzinna ekipa z Łodzi. Konkretnie, czysto, bez niespodzianek.</div>
+  <p>Odśwież swoje wnętrze z fachowcami, którzy mają za sobą ponad 30 lat pracy.</p>
+  <p>Wycena przed startem + porządek na budowie + OC firmy + faktura VAT = remont bez nerwów.</p>
+  <div class="row"><a class="btn bo" href="#kontakt">Zapytaj o wycenę</a><a class="btn bg" href="tel:+48600340962">Zadzwoń teraz</a></div>
+</div></div>
 
-    <div class="actions">
-      <a class="btn" href="#kontakt">Zapytaj o wycenę</a>
-      <a class="outline" href="tel:+48600340962">Zadzwoń teraz</a>
-    </div>
-
-    <div class="stats">
-      <div class="stat"><b>Łódź + okolice</b><small>Działamy lokalnie</small></div>
-      <div class="stat"><b>OC firmy</b><small>200 000 zł</small></div>
-      <div class="stat"><b>Faktura VAT</b><small>Wystawiamy faktury VAT</small></div>
-    </div>
+<section data-v="home" style="background:var(--bg)"><div class="w t">
+  <h2>Dlaczego warto wybrać <em>BUDOMAX</em>?</h2>
+  <p class="s">Wybierz ekipę, która robi swoje, odbiera telefon i dotrzymuje ustaleń.</p>
+  <div class="g">
+    <div class="f"><div class="ci"><svg class="i"><use href="#clock"/></svg></div><h3>30+ lat doświadczenia</h3><p>Praktyka z budów w Polsce, Niemczech i Holandii.</p></div>
+    <div class="f"><div class="ci"><svg class="i"><use href="#shield"/></svg></div><h3>Wycena przed startem</h3><p>Ustalamy zakres prac i cenę, zanim zaczniemy robotę.</p></div>
+    <div class="f"><div class="ci"><svg class="i"><use href="#spark"/></svg></div><h3>Czystość</h3><p>Dbamy o porządek na budowie i o Twoje wnętrze.</p></div>
+    <div class="f"><div class="ci"><svg class="i"><use href="#users"/></svg></div><h3>Rodzinna ekipa</h3><p>Ojciec, syn i wieloletni przyjaciel. Wiesz, kto u Ciebie pracuje.</p></div>
   </div>
-</section>
+</div></section>
 
-<section class="section light" id="uslugi">
-  <div class="wrap">
-    <h2>Co robimy</h2>
-
-    <div class="cards">
-      <article class="card"><div class="num">01</div><h3>Malowanie</h3><p>Przygotowanie powierzchni, gruntowanie i malowanie ścian oraz sufitów.</p></article>
-      <article class="card"><div class="num">02</div><h3>Gładzie</h3><p>Gładzie, szlifowanie i przygotowanie ścian pod idealne malowanie.</p></article>
-      <article class="card"><div class="num">03</div><h3>Zabudowy GK</h3><p>Ścianki, zabudowy, sufity podwieszane i przygotowanie pod dalsze wykończenie.</p></article>
-      <article class="card"><div class="num">04</div><h3>Łazienki</h3><p>Kompleksowe remonty i wykończenie łazienek od przygotowania po finalne prace.</p></article>
-      <article class="card"><div class="num">05</div><h3>Podłogi</h3><p>Prace związane z przygotowaniem i wykonaniem nowych podłóg.</p></article>
-      <article class="card"><div class="num">06</div><h3>Kompleksowe remonty</h3><p>Koordynacja prac i wykonanie całego zakresu wykończeniowego.</p></article>
-    </div>
+<section class="alt" data-v="home"><div class="w t">
+  <h2>Usługi remontowe <em>BUDOMAX</em></h2>
+  <p class="s">Kompleksowe prace wykończeniowe dla mieszkań, domów i obiektów w Łodzi i okolicach.</p>
+  <div class="g3" style="text-align:left">
+    <div class="c top"><div class="sq"><svg class="i"><use href="#home"/></svg></div><h3>Malowanie</h3><p>Przygotowanie powierzchni, gruntowanie i malowanie ścian oraz sufitów.</p><a class="m" href="#uslugi">Dowiedz się więcej →</a></div>
+    <div class="c top"><div class="sq"><svg class="i"><use href="#lay"/></svg></div><h3>Gładzie</h3><p>Gładzie i szlifowanie, żeby ściany były gotowe pod idealne malowanie.</p><a class="m" href="#uslugi">Dowiedz się więcej →</a></div>
+    <div class="c top"><div class="sq"><svg class="i"><use href="#brief"/></svg></div><h3>Remonty kompleksowe</h3><p>Koordynujemy prace i wykonujemy cały zakres wykończeniowy pod klucz.</p><a class="m" href="#uslugi">Dowiedz się więcej →</a></div>
   </div>
-</section>
+</div></section>
 
-<section class="section">
-  <div class="wrap">
-    <div class="eyebrow">Doświadczenie</div>
-    <h2>30+ lat fachu.<br>Polska, Niemcy i Holandia.</h2>
-    <p class="lead">BUDOMAX tworzą ojciec, syn i wieloletni przyjaciel ojca. Starsi członkowie ekipy mają ponad 30 lat doświadczenia zdobywanego w Polsce, Niemczech i Holandii. Młodsze pokolenie od ponad 2 lat stale rozwija umiejętności i uczy się fachu bezpośrednio przy realizowanych pracach.</p>
+<div class="cta" data-v="home"><div class="w">
+  <h2>Potrzebujesz wyceny?</h2><p>Skontaktuj się z nami, a ustalimy zakres prac i termin wyceny.</p>
+  <div class="row"><a class="btn bl" href="#kontakt">Formularz kontaktowy</a><a class="btn bg" href="tel:+48600340962">Zadzwoń: 600 340 962</a></div>
+</div></div>
 
-    <div class="cards">
-      <article class="card darkcard"><div class="num">DOŚWIADCZENIE</div><h3>30+ lat</h3><p>Wieloletnia praktyka i doświadczenie naszych fachowców na różnych rodzajach obiektów.</p></article>
-      <article class="card darkcard"><div class="num">WSPÓŁPRACA</div><h3>Duże firmy</h3><p>Doświadczenie we współpracy przy realizacjach dla firm takich jak STRABAG i Budimex.</p></article>
-    </div>
+<!-- UŚLUGI -->
+<div class="ph" data-v="uslugi"><div class="w"><h1>Usługi</h1><p>Malowanie, gładzie, zabudowy GK, łazienki, podłogi i remonty pod klucz.</p></div></div>
+<section data-v="uslugi"><div class="w"><div class="g3">
+  <div class="c tc"><div class="sq r"><svg class="i"><use href="#home"/></svg></div><h3>Malowanie</h3><p>Przygotowanie powierzchni, gruntowanie i malowanie ścian oraz sufitów. Zabezpieczamy meble i podłogi.</p><ul class="pl"><li>Ściany i sufity</li><li>Gruntowanie</li><li>Zabezpieczenie mebli</li></ul><a class="m" href="#kontakt">Zapytaj o usługę ›</a></div>
+  <div class="c tc"><div class="sq r"><svg class="i"><use href="#lay"/></svg></div><h3>Gładzie</h3><p>Gładzie gipsowe i szlifowanie. Równe ściany, gotowe pod malowanie.</p><ul class="pl"><li>Gładzie</li><li>Szlifowanie</li><li>Pod malowanie</li></ul><a class="m" href="#kontakt">Zapytaj o usługę ›</a></div>
+  <div class="c tc"><div class="sq r"><svg class="i"><use href="#cols"/></svg></div><h3>Zabudowy GK</h3><p>Ścianki, zabudowy i sufity podwieszane. Przygotowanie pod dalsze wykończenie.</p><ul class="pl"><li>Ścianki</li><li>Sufity podwieszane</li><li>Zabudowy</li></ul><a class="m" href="#kontakt">Zapytaj o usługę ›</a></div>
+  <div class="c tc"><div class="sq r"><svg class="i"><use href="#edit"/></svg></div><h3>Łazienki</h3><p>Kompleksowy remont i wykończenie łazienek od przygotowania po finalne prace.</p><ul class="pl"><li>Remont łazienek</li><li>Wykończenie</li></ul><a class="m" href="#kontakt">Zapytaj o usługę ›</a></div>
+  <div class="c tc"><div class="sq r"><svg class="i"><use href="#lay"/></svg></div><h3>Podłogi</h3><p>Przygotowanie podłoża i wykonanie nowych podłóg.</p><ul class="pl"><li>Przygotowanie podłoża</li><li>Nowe podłogi</li></ul><a class="m" href="#kontakt">Zapytaj o usługę ›</a></div>
+  <div class="c tc"><div class="sq r"><svg class="i"><use href="#build"/></svg></div><h3>Remonty kompleksowe</h3><p>Koordynacja prac i wykonanie całego zakresu wykończeniowego. Mieszkania, biura, obiekty.</p><ul class="pl"><li>Koordynacja prac</li><li>Cały zakres</li><li>Obiekty</li></ul><a class="m" href="#kontakt">Zapytaj o usługę ›</a></div>
+</div>
+<p class="t" style="margin:44px 0 0">Pracujemy też na obiektach: biura, magazyny, szkoły, szpitale i przychodnie, banki, spółdzielnie mieszkaniowe. Mamy za sobą realizacje m.in. dla STRABAG i Budimex.</p>
+</div></section>
+
+<!-- CENNIK -->
+<div class="ph" data-v="cennik"><div class="w"><h1>Cennik usług</h1><p>Ostateczną cenę podajemy po ustaleniu zakresu prac.</p></div></div>
+<section data-v="cennik"><div class="w pr">
+  <h3>Malowanie</h3>
+  <div class="rw"><span>Malowanie ścian</span><b class="p">wycena</b></div>
+  <div class="rw"><span>Malowanie sufitów</span><b class="p">wycena</b></div>
+  <h3>Gładzie</h3>
+  <div class="rw"><span>Gładzie gipsowe</span><b class="p">wycena</b></div>
+  <div class="rw"><span>Szlifowanie</span><b class="p">wycena</b></div>
+  <h3>Zabudowy GK</h3>
+  <div class="rw"><span>Ścianki i zabudowy</span><b class="p">wycena</b></div>
+  <div class="rw"><span>Sufity podwieszane</span><b class="p">wycena</b></div>
+  <h3>Łazienki, podłogi, remonty kompleksowe</h3>
+  <div class="rw"><span>Remont łazienki</span><b class="p">wycena</b></div>
+  <div class="rw"><span>Podłogi</span><b class="p">wycena</b></div>
+  <div class="rw"><span>Remont pod klucz</span><b class="p">wycena</b></div>
+  <div class="info"><b style="color:var(--ink)">Informacje dodatkowe</b><ul><li>Cena zależy od metrażu, stanu ścian i zakresu prac.</li><li>Wycenę przygotowujemy przed rozpoczęciem robót.</li><li>Za każde zlecenie wystawiamy fakturę VAT.</li></ul></div>
+</div>
+<div class="w t" style="margin-top:50px"><h2 style="font-size:28px">Potrzebujesz dokładnej wyceny?</h2><p class="s" style="margin-bottom:22px">Napisz lub zadzwoń, a ustalimy zakres prac i przygotujemy wycenę.</p><a class="btn bo" href="#kontakt">Zapytaj o wycenę</a></div></section>
+
+<!-- REALIZACJE -->
+<div class="ph" data-v="realizacje"><div class="w"><h1>Realizacje</h1><p>Efekty naszej pracy.</p></div></div>
+<section data-v="realizacje"><div class="w"><div class="gal" id="gal"></div><p class="t" id="empty">Zdjęcia realizacji pojawią się tutaj wkrótce.</p></div></section>
+
+<!-- BLOG -->
+<div class="ph" data-v="blog"><div class="w"><h1>Blog</h1><p>Krótkie porady przed remontem.</p></div></div>
+<section data-v="blog"><div class="w" style="max-width:820px">
+  <details open><summary>Po co gładzie przed malowaniem?</summary><p>Gładź wyrównuje ścianę i zakrywa drobne nierówności oraz pęknięcia. Bez niej światło z okna podkreśli każdą nierówność, nawet pod dobrą farbą. Dlatego gładzie i szlifowanie to etap, na którym nie warto oszczędzać.</p></details>
+  <details><summary>Jak przygotować mieszkanie do remontu?</summary><p>Wynieś drobne rzeczy i przedmioty wartościowe, a większe meble zsuń na środek pokoju. Zabezpieczenie podłóg i mebli bierzemy na siebie. Warto wcześniej ustalić zakres prac oraz dostęp do wody i prądu.</p></details>
+  <details><summary>Co zawrzeć w zapytaniu o wycenę?</summary><p>Podaj rodzaj prac, przybliżony metraż, stan ścian i to, czy pomieszczenia będą puste. Kilka zdjęć bardzo przyspiesza wycenę. Napisz też, kiedy chcesz zacząć.</p></details>
+</div></section>
+
+<!-- KONTAKT -->
+<div class="ph" data-v="kontakt"><div class="w"><h1>Kontakt</h1><p>Skontaktuj się z nami, a ustalimy zakres prac i termin wyceny.</p></div></div>
+<section data-v="kontakt"><div class="w kg">
+  <div>
+    <h2>Dane kontaktowe</h2>
+    <div class="kc"><div class="ci"><svg class="i"><use href="#phone"/></svg></div><div><h4>Telefon</h4><a class="n" href="tel:+48600340962">600 340 962</a></div></div>
+    <div class="kc"><div class="ci"><svg class="i"><use href="#mail"/></svg></div><div><h4>E-mail</h4><a href="mailto:kontaktbudomax@gmail.com">kontaktbudomax@gmail.com</a></div></div>
+    <div class="kc"><div class="ci d"><svg class="i"><use href="#pin"/></svg></div><div><h4>Obszar działania</h4>Łódź i okolice</div></div>
   </div>
-</section>
-
-<section class="section light" id="obiekty">
-  <div class="wrap">
-    <div class="eyebrow">Realizacje obiektowe</div>
-    <h2>Obiekty, które znamy.</h2>
-    <div class="cards">
-      <article class="card"><div class="num">01</div><h3>Biura</h3></article>
-      <article class="card"><div class="num">02</div><h3>Magazyny</h3></article>
-      <article class="card"><div class="num">03</div><h3>Szkoły</h3></article>
-      <article class="card"><div class="num">04</div><h3>Szpitale i przychodnie</h3></article>
-      <article class="card"><div class="num">05</div><h3>Banki</h3></article>
-      <article class="card"><div class="num">06</div><h3>Spółdzielnie mieszkaniowe</h3></article>
-      <article class="card"><div class="num">07</div><h3>Inne obiekty</h3></article>
-    </div>
+  <div>
+    <h2>Formularz kontaktowy</h2>
+    <form id="f">
+      <div class="fr"><label>Imię i nazwisko *<input name="n" autocomplete="name" placeholder="Jan Kowalski" required></label>
+      <label>Telefon *<input name="t" type="tel" autocomplete="tel" placeholder="600 000 000" required></label></div>
+      <label>E-mail<input name="e" type="email" autocomplete="email" placeholder="jan@example.com"></label>
+      <label>Rodzaj usługi<select name="u"><option value="">Wybierz usługę…</option><option>Malowanie</option><option>Gładzie</option><option>Zabudowy GK</option><option>Łazienki</option><option>Podłogi</option><option>Remont kompleksowy</option><option>Inne</option></select></label>
+      <label>Wiadomość *<textarea name="m" rows="5" placeholder="Opisz krótko, czego potrzebujesz…" required></textarea></label>
+      <label class="ck"><input type="checkbox" required>Wyrażam zgodę na przetwarzanie moich danych osobowych w celu odpowiedzi na zapytanie. <a href="polityka-prywatnosci.html" style="color:var(--tl)">Polityka prywatności</a></label>
+      <input name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn bt" type="submit">Wyślij wiadomość</button>
+      <p class="nt" id="s" role="status"></p>
+    </form>
   </div>
-</section>
-
-<section class="section" id="onas">
-  <div class="wrap">
-    <div class="about">
-      <div>
-        <div class="eyebrow">BUDOMAX</div>
-        <h2>Rodzinna ekipa,<br>konkretna robota.</h2>
-        <p class="lead">Jesteśmy ekipą złożoną z ojca, syna i wieloletniego przyjaciela ojca. Stawiamy na solidne wykonanie, porządek na budowie i bezpośredni kontakt z klientem.</p>
-        <ul class="checks">
-          <li>Obsługujemy Łódź i okolice</li>
-          <li>Wystawiamy faktury VAT</li>
-          <li>Ubezpieczenie OC firmy do 200 000 zł</li>
-          <li>Wycena zakresu prac przed rozpoczęciem</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="gallery" id="realizacje">
-      <div class="eyebrow">Nasze realizacje</div>
-      <h2>Efekty naszej pracy.</h2>
-      <div class="gallery-track" id="galleryTrack">
-        <img src="korytarz.jpg" alt="Realizacja remontowa BUDOMAX — zdjęcie 1" loading="lazy">
-        <img src="korytarz 1.jpg" alt="Realizacja remontowa BUDOMAX — zdjęcie 2" loading="lazy">
-        <img src="panele.jpg" alt="Realizacja remontowa BUDOMAX — zdjęcie 3" loading="lazy">
-        <img src="panele1.jpg" alt="Realizacja remontowa BUDOMAX — zdjęcie 4" loading="lazy">
-        <img src="sufit.jpg" alt="Realizacja remontowa BUDOMAX — zdjęcie 5" loading="lazy">
-        <img src="stelarz.jpg" alt="Realizacja remontowa BUDOMAX — zdjęcie 6" loading="lazy">
-        <img src="sp.jpg" alt="Realizacja remontowa BUDOMAX — zdjęcie 7" loading="lazy">
-      </div>
-      <div class="gallery-controls">
-        <button type="button" onclick="document.getElementById('galleryTrack').scrollBy({left:-500,behavior:'smooth'})" aria-label="Poprzednie zdjęcia">←</button>
-        <button type="button" onclick="document.getElementById('galleryTrack').scrollBy({left:500,behavior:'smooth'})" aria-label="Następne zdjęcia">→</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section light" id="kontakt">
-  <div class="wrap contact">
-    <div>
-      <div class="eyebrow">Kontakt</div>
-      <h2>Porozmawiajmy o remoncie.</h2>
-      <p class="lead">Zadzwoń lub napisz — ustalimy zakres prac i termin wyceny.</p>
-    </div>
-    <div class="contactbox">
-      <div class="eyebrow">BUDOMAX</div>
-      <a href="tel:+48600340962">Zadzwoń: 600 340 962</a>
-      <a href="mailto:kontaktbudomax@gmail.com">Napisz: kontaktbudomax@gmail.com</a>
-      <p>Łódź i okolice</p>
-    </div>
-  </div>
-</section>
+</div></section>
 </main>
 
-<footer>
-  <div class="wrap footer">
-    <div class="footer-wrap">
-      <div>© 2026 BUDOMAX — Remonty i wykończenia • Łódź i okolice</div>
-      <div><a href="polityka-prywatnosci.html" class="footer-link">Polityka prywatności</a></div>
+<footer><div class="w">
+  <div class="fg">
+    <div><a class="logo" href="#home" style="padding:0"><b>B</b>BUDOMAX</a><p>Rodzinna ekipa remontowa z Łodzi. Malowanie, gładzie, zabudowy GK, łazienki, podłogi i remonty kompleksowe.</p></div>
+    <div><a href="#uslugi">Malowanie</a><a href="#uslugi">Gładzie</a><a href="#uslugi">Zabudowy GK</a><a href="#uslugi">Łazienki</a><a href="#uslugi">Podłogi</a><a href="#uslugi">Remonty kompleksowe</a></div>
+    <div><a href="#home">Strona główna</a><a href="#uslugi">Usługi</a><a href="#cennik">Cennik</a><a href="#realizacje">Realizacje</a><a href="#blog">Blog</a><a href="#kontakt">Kontakt</a></div>
+    <div>
+      <div class="ct"><svg class="i"><use href="#pin"/></svg><span>Łódź i okolice</span></div>
+      <div class="ct"><svg class="i"><use href="#phone"/></svg><a href="tel:+48600340962">600 340 962</a></div>
+      <div class="ct"><svg class="i"><use href="#mail"/></svg><a href="mailto:kontaktbudomax@gmail.com">kontaktbudomax@gmail.com</a></div>
     </div>
   </div>
-</footer>
+  <div class="cp"><span>© 2026 BUDOMAX. Wszelkie prawa zastrzeżone.</span><a href="polityka-prywatnosci.html">Polityka prywatności</a></div>
+</div></footer>
+
+<script>
+var T={home:"",uslugi:"Usługi",cennik:"Cennik",realizacje:"Realizacje",blog:"Blog",kontakt:"Kontakt"};
+function route(){var p=location.hash.slice(1);if(!(p in T))p="home";document.body.dataset.p=p;
+  document.title=(p=="home"?"":T[p]+" – ")+"BUDOMAX – Remonty Łódź";
+  document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")=="#"+p)});
+  window.scrollTo(0,0)}
+addEventListener("hashchange",route);route();
+(function(){var gal=document.getElementById("gal"),n=0;
+  ["korytarz.jpg","korytarz 1.jpg","panele.jpg","panele1.jpg","sufit.jpg","stelarz.jpg","sp.jpg"].forEach(function(f,i){
+    var im=new Image();im.loading="lazy";im.alt="Realizacja BUDOMAX, zdjęcie "+(i+1);
+    im.onload=function(){gal.appendChild(im);if(!n++)document.getElementById("empty").hidden=true};im.src=encodeURI(f)})})();
+document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();var d=new FormData(e.target);
+  var b=e.target.querySelector("button"),s=document.getElementById("s");b.disabled=true;s.textContent="Wysyłam…";
+  fetch("https://formsubmit.co/ajax/kontaktbudomax@gmail.com",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({_subject:"Zapytanie o wycenę ze strony BUDOMAX",_template:"table",_captcha:"false",_honey:d.get("_honey"),"Imię i nazwisko":d.get("n"),Telefon:d.get("t"),"E-mail":d.get("e"),Usługa:d.get("u"),Wiadomość:d.get("m")})})
+  .then(function(r){if(!r.ok)throw 0;return r.json()})
+  .then(function(){e.target.reset();s.textContent="Dziękujemy! Wiadomość została wysłana. Odezwiemy się najszybciej, jak to możliwe."})
+  .catch(function(){s.innerHTML="Nie udało się wysłać wiadomości. Zadzwoń: <a href=\"tel:+48600340962\">600 340 962</a> lub napisz na kontaktbudomax@gmail.com."})
+  .finally(function(){b.disabled=false});
+  });
+</script>
 </body>
 </html>

@@ -1,0 +1,114 @@
+{
+  "redirects": [
+    {
+      "source": "/strony/uslugi.html",
+      "destination": "/uslugi",
+      "permanent": true
+    },
+    {
+      "source": "/strony/malowanie-lodz.html",
+      "destination": "/malowanie-lodz",
+      "permanent": true
+    },
+    {
+      "source": "/strony/gladzie-lodz.html",
+      "destination": "/gladzie-lodz",
+      "permanent": true
+    },
+    {
+      "source": "/strony/zabudowy-gk-lodz.html",
+      "destination": "/zabudowy-gk-lodz",
+      "permanent": true
+    },
+    {
+      "source": "/strony/remonty-lazienek-lodz.html",
+      "destination": "/remonty-lazienek-lodz",
+      "permanent": true
+    },
+    {
+      "source": "/strony/podlogi-lodz.html",
+      "destination": "/podlogi-lodz",
+      "permanent": true
+    },
+    {
+      "source": "/strony/kompleksowe-remonty-lodz.html",
+      "destination": "/kompleksowe-remonty-lodz",
+      "permanent": true
+    },
+    {
+      "source": "/strony/o-firmie.html",
+      "destination": "/o-firmie",
+      "permanent": true
+    },
+    {
+      "source": "/strony/realizacje.html",
+      "destination": "/realizacje",
+      "permanent": true
+    },
+    {
+      "source": "/strony/cennik.html",
+      "destination": "/cennik",
+      "permanent": true
+    },
+    {
+      "source": "/strony/kontakt.html",
+      "destination": "/kontakt",
+      "permanent": true
+    },
+    {
+      "source": "/strony/polityka-prywatnosci.html",
+      "destination": "/polityka-prywatnosci",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/uslugi",
+      "destination": "/strony/uslugi.html"
+    },
+    {
+      "source": "/malowanie-lodz",
+      "destination": "/strony/malowanie-lodz.html"
+    },
+    {
+      "source": "/gladzie-lodz",
+      "destination": "/strony/gladzie-lodz.html"
+    },
+    {
+      "source": "/zabudowy-gk-lodz",
+      "destination": "/strony/zabudowy-gk-lodz.html"
+    },
+    {
+      "source": "/remonty-lazienek-lodz",
+      "destination": "/strony/remonty-lazienek-lodz.html"
+    },
+    {
+      "source": "/podlogi-lodz",
+      "destination": "/strony/podlogi-lodz.html"
+    },
+    {
+      "source": "/kompleksowe-remonty-lodz",
+      "destination": "/strony/kompleksowe-remonty-lodz.html"
+    },
+    {
+      "source": "/o-firmie",
+      "destination": "/strony/o-firmie.html"
+    },
+    {
+      "source": "/realizacje",
+      "destination": "/strony/realizacje.html"
+    },
+    {
+      "source": "/cennik",
+      "destination": "/strony/cennik.html"
+    },
+    {
+      "source": "/kontakt",
+      "destination": "/strony/kontakt.html"
+    },
+    {
+      "source": "/polityka-prywatnosci",
+      "destination": "/strony/polityka-prywatnosci.html"
+    }
+  ]
+}

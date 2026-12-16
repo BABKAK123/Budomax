@@ -17,7 +17,7 @@
 
 .project {
  display:grid;
- grid-template-columns: minmax(230px, .75fr) minmax(0, 1.6fr);
+ grid-template-columns:minmax(230px,.75fr) minmax(0,1.6fr);
  gap:35px;
  padding:30px 0;
  border-bottom:1px solid #e5e5e5;
@@ -115,6 +115,7 @@
  font-size:14px;
  text-align:center;
 }
+
 @media(max-width:760px) {
  .projects { padding:30px 0; }
  .project {
@@ -203,7 +204,7 @@
  </div>
 </article>
 
-<!-- 3. PRACE MALARSKIE ALEKSANDRÓW -->
+<!-- 3. PRACE MALARSKIE -->
 <article class="project">
  <div class="project-info">
   <span class="eyebrow">Klient prywatny</span>
@@ -242,19 +243,20 @@
  </div>
  <div class="project-gallery">
   <button data-caption="Montaż paneli podłogowych"><img src="/14.jpg" alt="Panele podłogowe – mieszkanie prywatne" loading="lazy"></button>
+  <!-- Drugie zdjęcie paneli do dodania po ustaleniu numeru pliku -->
  </div>
 </article>
 
-<!-- 6. MAŁE MIESZKANIE -->
+<!-- 6. MAŁE MIESZKANIE W ŁODZI -->
 <article class="project">
  <div class="project-info">
   <span class="eyebrow">Klient prywatny</span>
-  <h2>Malowanie mieszkania</h2>
+  <h2>Malowanie małego mieszkania</h2>
   <p>Prace malarskie w niewielkim mieszkaniu prywatnym.</p>
-  <span class="project-location">Aleksandrów Łódzki</span>
+  <span class="project-location">Łódź</span>
  </div>
  <div class="project-gallery">
-  <button data-caption="Malowanie mieszkania – Aleksandrów Łódzki"><img src="/13.jpg" alt="Malowanie mieszkania w Aleksandrowie Łódzkim" loading="lazy"></button>
+  <button data-caption="Malowanie małego mieszkania – Łódź"><img src="/13.jpg" alt="Malowanie małego mieszkania w Łodzi" loading="lazy"></button>
  </div>
 </article>
 
@@ -337,6 +339,7 @@
 (function(){
  const menu=document.getElementById('menu');
  const toggle=document.querySelector('.menu-toggle');
+
  if(menu && toggle){
   toggle.addEventListener('click',()=>{
    const open=menu.classList.toggle('open');
@@ -347,33 +350,48 @@
  // Obsługa zgód cookies
  const K='bm_cookies';
  const cookie=document.getElementById('cookie');
- function get(){try{return localStorage.getItem(K)}catch(e){return null}}
- function set(value){try{localStorage.setItem(K,value)}catch(e){}cookie.hidden=true}
+
+ function get(){
+  try{return localStorage.getItem(K)}catch(e){return null}
+ }
+
+ function set(value){
+  try{localStorage.setItem(K,value)}catch(e){}
+  cookie.hidden=true;
+ }
+
  document.getElementById('ck-all').onclick=()=>set('all');
  document.getElementById('ck-nec').onclick=()=>set('necessary');
  document.getElementById('cookie-settings').onclick=()=>cookie.hidden=false;
+
  if(!get())cookie.hidden=false;
 
- // Galeria zdjęć – osobne przechodzenie w ramach każdej realizacji
+ // Galeria zdjęć – przechodzenie tylko w ramach danej realizacji
  const box=document.getElementById('lightbox');
  const big=document.getElementById('lightbox-img');
  const caption=document.getElementById('lightbox-caption');
- let photos=[],index=0;
+
+ let photos=[];
+ let index=0;
 
  function show(i){
   index=(i+photos.length)%photos.length;
   const btn=photos[index];
   const img=btn.querySelector('img');
+
   big.src=img.src;
   big.alt=img.alt;
   caption.textContent=btn.dataset.caption || img.alt;
  }
+
  function close(){
   box.classList.remove('active');
   document.body.style.overflow='';
  }
+
  document.querySelectorAll('.project-gallery').forEach(gallery=>{
   const buttons=Array.from(gallery.querySelectorAll('button'));
+
   buttons.forEach((button,i)=>{
    button.addEventListener('click',()=>{
     photos=buttons;
@@ -383,10 +401,15 @@
    });
   });
  });
+
  document.querySelector('.lightbox-close').onclick=close;
  document.querySelector('.lightbox-prev').onclick=()=>show(index-1);
  document.querySelector('.lightbox-next').onclick=()=>show(index+1);
- box.addEventListener('click',e=>{if(e.target===box)close()});
+
+ box.addEventListener('click',e=>{
+  if(e.target===box)close();
+ });
+
  document.addEventListener('keydown',e=>{
   if(!box.classList.contains('active'))return;
   if(e.key==='Escape')close();

@@ -205,3 +205,19 @@
   .price-table td:last-child{white-space:normal}
   .page-hero{padding:52px 0 46px}
 }
+
+/* ===== Większe małe teksty na komputerze ===== */
+@media (min-width: 981px) {
+  .navlinks, .header .navlinks a { font-size: 16px; }
+  .btn, .btn-outline, .btn-ghost { font-size: 15px; }
+  .eyebrow, .service-no, .more { font-size: 14px; }
+  .hero-note, .trust-item small, .visual-label small { font-size: 15px; }
+  .visual-label strong { font-size: 18px; }
+  .section-intro, .service p, .card p, .step p { font-size: 16px; }
+  .prose p, .faq details p, .legal p, .legal li { font-size: 17px; }
+  .card li a, .areas li, .crumbs { font-size: 15px; }
+  .price-table th { font-size: 13px; }
+  .price-table td { font-size: 17px; }
+  .price-table td small, .price-block > p, .price-note, .cookie p { font-size: 15px; }
+  .footer, .footer-grid, .footer-grid strong { font-size: 15px; }
+}
